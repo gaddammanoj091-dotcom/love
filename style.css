@@ -1,0 +1,443 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff0f8 0%, #f8e1ff 100%);
+    color: #333;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* BACKGROUND ELEMENTS */
+#particles, #floating-elements {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 160px 20px 120px;
+    background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45)),
+        url('https://source.unsplash.com/random/1920x1080/?romantic,couple,pink') center/cover;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.main-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 5.5rem;
+    cursor: pointer;
+    text-shadow: 0 0 30px #ff69b4;
+    transition: all 0.5s;
+}
+
+.main-title:hover {
+    transform: scale(1.1) rotate(5deg);
+    text-shadow: 0 0 50px #ff1493;
+}
+
+/* TIMERS */
+.age-timer, .days-left {
+    background: rgba(255,255,255,0.95);
+    color: #c2185b;
+    padding: 20px 35px;
+    border-radius: 30px;
+    display: inline-block;
+    margin: 20px 10px;
+    font-size: 1.35rem;
+    box-shadow: 0 15px 40px rgba(233,30,99,0.3);
+}
+
+/* SECTIONS */
+.section {
+    padding: 90px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 1s ease;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    color: #c2185b;
+    margin-bottom: 40px;
+}
+
+/* CARD STYLE */
+.love-letter, .music-player, .gift-message {
+    background: rgba(255,255,255,0.92);
+    border-radius: 30px;
+    padding: 50px 40px;
+    box-shadow: 0 25px 70px rgba(233,30,99,0.25);
+    backdrop-filter: blur(10px);
+}
+
+/* LOVE METER */
+.meter {
+    height: 30px;
+    background: #ffe4f3;
+    border-radius: 50px;
+    max-width: 500px;
+    margin: 30px auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, gold, #ffd700);
+    transition: width 0.8s ease;
+}
+
+/* BUTTONS */
+.love-btn, .confetti-btn {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    background: linear-gradient(#e91e63, #c2185b);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(233,30,99,0.5);
+}
+
+.love-btn:hover, .confetti-btn:hover {
+    transform: scale(1.1);
+}
+
+/* CAKE */
+.cake {
+    font-size: 110px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cake:hover {
+    transform: scale(1.15);
+}
+
+.candles {
+    font-size: 60px;
+}
+
+.cake-message {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #c2185b;
+    font-family: 'Great Vibes', cursive;
+}
+
+/* GIFT */
+.gift-box {
+    font-size: 130px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.gift-box:hover {
+    transform: rotate(20deg) scale(1.2);
+}
+
+/* AFFIRMATION */
+.affirmation {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.2rem;
+    color: #e91e63;
+}
+
+/* PHOTOS */
+.photo-grid img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(233,30,99,0.3);
+    transition: 0.5s;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.08);
+}
+
+/* 💌 UNLOCK */
+.unlock input {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    margin: 10px;
+}
+
+.unlock button {
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    background: gold;
+    cursor: pointer;
+}
+
+/* 📸 SLIDESHOW */
+.slideshow img {
+    width: 320px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* 🐱 CAT GAME */
+#cat-area {
+    height: 200px;
+    position: relative;
+}
+
+.cat {
+    position: absolute;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* 🎁 HIDDEN */
+#hidden-surprise {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 40px;
+    cursor: pointer;
+    animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+}
+
+/* 💛 GOLD MODE */
+.gold-mode {
+    background: black !important;
+    color: gold !important;
+}
+
+/* 💬 CHAT */
+.chat-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: left;
+    max-width: 500px;
+    margin: auto;
+}
+
+/* 💞 GENERATOR */
+#love-reason {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #c2185b;
+}
+
+/* 🎯 QUIZ */
+.quiz button {
+    padding: 10px 25px;
+}
+
+/* ⭐ WISH */
+#wish-msg {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+/* 💍 PROMISES */
+.promises ul {
+    list-style: none;
+    font-size: 20px;
+}
+
+.promises li {
+    margin: 10px;
+}
+
+/* HIDDEN */
+.hidden {
+    display: none;
+}
+
+/* ANIMATION */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* HER MEMORIES SECTION */
+.her-memories {
+    background: linear-gradient(135deg, #fff8e1, #ffe0f0);
+    border-radius: 30px;
+    padding: 60px 20px;
+}
+
+/* GOLD TITLE */
+.her-memories h2 {
+    color: gold;
+    text-shadow: 0 0 15px rgba(255,215,0,0.9);
+}
+
+/* LINE */
+.her-line {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #c2185b;
+    font-style: italic;
+}
+
+/* GRID */
+.her-memories .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+/* IMAGE STYLE */
+.her-memories img {
+    width: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* HOVER EFFECT */
+.her-memories img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px gold, 0 0 40px pink;
+}
+
+/* FULL SCREEN POPUP */
+#image-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#image-popup img {
+    max-width: 90%;
+    max-height: 85%;
+    border-radius: 20px;
+    box-shadow: 0 0 40px gold;
+}
+
+/* CLOSE BUTTON */
+#close-popup {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+/* MEMORIES SECTION */
+.memories {
+    background: linear-gradient(135deg, #ffe6f0, #f3e8ff);
+    border-radius: 30px;
+    padding: 60px 20px;
+}
+
+/* GRID */
+.memories .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+/* IMAGE STYLE */
+.memories img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    filter: brightness(0.95);
+}
+
+/* HOVER EFFECT */
+.memories img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* POPUP VIEW */
+#gallery-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* POPUP IMAGE */
+#gallery-popup img {
+    max-width: 90%;
+    max-height: 85%;
+    border-radius: 20px;
+    animation: fadeIn 0.4s ease;
+}
+
+/* CLOSE BUTTON */
+#close-gallery {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ARROWS */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+}
+
+#prev { left: 20px; }
+#next { right: 20px; }
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+}
